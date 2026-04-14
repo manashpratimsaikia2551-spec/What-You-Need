@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What You Need</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5f7fa;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #0d6efd, #00c6ff);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* NAVBAR */
+nav {
+    background: #111;
+    padding: 12px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover {
+    color: #0d6efd;
+}
+
+/* SECTION */
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* BUTTON */
+.btn {
+    background: #0d6efd;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* CARD UI */
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    margin: 15px;
+    padding: 25px;
+    border-radius: 15px;
+    width: 260px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* FORM */
+form input, form textarea {
+    width: 80%;
+    padding: 10px;
+    margin: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    padding: 15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>What You Need</h1>
+    <p>Learn Mathematics & GK</p>
+    <p>📘 গণিত আৰু সাধাৰণ জ্ঞান শিকক</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#youtube">YouTube</a>
+    <a href="#notes">Notes</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome to What You Need</h2>
+    <p>Best platform for Mathematics & GK</p>
+    <p>সৰ্বোত্তম শিক্ষা প্লেটফৰ্ম</p>
+    <a class="btn" href="#youtube">Start Learning</a>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p><b>Manash Pratim Saikia</b></p>
+    <p>B.Sc. Mathematics | 3 Years Teaching Experience</p>
+    <p>মই মনাশ প্ৰতিম শইকীয়া, ৩ বছৰৰ শিক্ষকতা অভিজ্ঞতা আছে।</p>
+</section>
+
+<section id="youtube">
+    <h2>My YouTube Channel</h2>
+
+    <iframe width="350" height="200"
+        src="https://www.youtube.com/embed?listType=user_uploads&list=UCGlH27fVEAR5Cevq6Gl6nRw">
+    </iframe>
+
+    <br><br>
+    <a class="btn" href="https://www.youtube.com/channel/UCGlH27fVEAR5Cevq6Gl6nRw" target="_blank">
+        Subscribe Now
+    </a>
+</section>
+
+<section id="notes">
+    <h2>Download Study Materials</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>Mathematics Notes</h3>
+            <p>Important formulas</p>
+            <a class="btn" href="#">Download</a>
+        </div>
+
+        <div class="card">
+            <h3>GK Notes</h3>
+            <p>SSC / AAI preparation</p>
+            <a class="btn" href="#">Download</a>
+        </div>
+
+        <div class="card">
+            <h3>Practice MCQs</h3>
+            <p>Exam-based questions</p>
+            <a class="btn" href="#">Download</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <p>📧 manashpratimsaikia2551@gmail.com</p>
+    <p>📱 9678842551</p>
+
+    <form>
+        <input type="text" placeholder="Your Name" required><br>
+        <input type="email" placeholder="Your Email" required><br>
+        <textarea placeholder="Your Message"></textarea><br>
+        <button class="btn">Send Message</button>
+    </form>
+
+</section>
+
+<footer>
+    <p>© 2026 What You Need</p>
+</footer>
+
+</body>
+</html>
